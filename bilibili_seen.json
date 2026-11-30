@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-11-30T15:37:27+08:00"
+      "last_seen_at": "2026-11-30T16:07:30+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3718,7 +3718,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-11-30T15:37:39+08:00"
+      "last_seen_at": "2026-11-30T16:07:42+08:00"
     },
     "BV1nWJX6KEst": {
       "title": "【萤火虫的出嫁】全12集 超清中字（未删减版）周更",
@@ -3900,7 +3900,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-11-30T15:37:51+08:00"
+      "last_seen_at": "2026-11-30T16:07:52+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全8集 超清中字（更新中）",
@@ -3909,7 +3909,7 @@
       "aid": "117381540086602",
       "thread_key": "dating_dark_summoner",
       "pubdate": 1791180267,
-      "page_count": 7,
+      "page_count": 9,
       "seen_cids": [
         "42477488551",
         "42675208568",
@@ -3917,7 +3917,9 @@
         "43097523498",
         "43246750529",
         "43457577728",
-        "43636819998"
+        "43636819998",
+        "44044978026",
+        "44045043541"
       ],
       "pages": [
         {
@@ -3975,9 +3977,25 @@
           "episode_no": 7,
           "episode_no_explicit": true,
           "duration": 1678
+        },
+        {
+          "cid": "44044978026",
+          "page": 8,
+          "part": "第8话",
+          "episode_no": 8,
+          "episode_no_explicit": true,
+          "duration": 1723
+        },
+        {
+          "cid": "44045043541",
+          "page": 9,
+          "part": "第9话",
+          "episode_no": 9,
+          "episode_no_explicit": true,
+          "duration": 1618
         }
       ],
-      "last_seen_at": "2026-11-30T15:37:54+08:00"
+      "last_seen_at": "2026-11-30T16:07:56+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -4920,7 +4938,7 @@
           "duration": 1798
         }
       ],
-      "last_seen_at": "2026-11-30T15:38:31+08:00"
+      "last_seen_at": "2026-11-30T16:08:28+08:00"
     },
     "BV1HW17zSEDq": {
       "title": "『FX战士久留美』第9话【中文字幕】",
@@ -4966,7 +4984,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-11-30T15:38:40+08:00"
+      "last_seen_at": "2026-11-30T16:08:07+08:00"
     },
     "BV1nw1tzyEpz": {
       "title": "【4K超清】某暗部的少女共栖 第8话",
@@ -4989,7 +5007,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-11-30T15:38:15+08:00"
+      "last_seen_at": "2026-11-30T16:08:13+08:00"
     },
     "BV13n1tzaEfL": {
       "title": "凡人修仙传 第202集 慕兰之战26",
@@ -5016,7 +5034,7 @@
     }
   },
   "last_checked_date": "2026-11-30",
-  "last_checked_at": "2026-11-30T15:38:45+08:00",
+  "last_checked_at": "2026-11-30T16:08:39+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5205,7 +5223,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-11-30T15:37:57+08:00",
+      "last_checked_at": "2026-11-30T16:07:58+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -5598,7 +5616,7 @@
       }
     },
     "dating_dark_summoner": {
-      "last_episode_notification_at": "2026-11-16T01:38:01+08:00",
+      "last_episode_notification_at": "2026-11-30T16:07:56+08:00",
       "source_check_complete": true,
       "source_alerts": {
         "upload:3546768887253334:dating_dark_summoner": {
@@ -5614,9 +5632,7 @@
       "alert_receipt": {
         "message_id": "1574117048517394596",
         "thread_id": "1561427452084092941"
-      },
-      "alerted_for": "2026-11-16T01:38:01+08:00",
-      "alerted_at": "2026-11-23T01:39:09+08:00"
+      }
     }
   },
   "last_check_complete": false,
@@ -6000,6 +6016,14 @@
     "bilibili:BV13n1tzaEfL:1": {
       "message_id": "1576072131454967858",
       "thread_id": "1524213532445376613"
+    },
+    "bilibili:BV1KsHj62Esc:8": {
+      "message_id": "1576872396269289512",
+      "thread_id": "1561427452084092941"
+    },
+    "bilibili:BV1KsHj62Esc:9": {
+      "message_id": "1576872396269289512",
+      "thread_id": "1561427452084092941"
     }
   },
   "repair_batches": {
@@ -6125,7 +6149,7 @@
     "video:BV1yqp46GEdk": "Bilibili pagelist unavailable for BV1yqp46GEdk: -404",
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
-    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404"
+    "video:BV1dNpe6jEj3": "Bilibili API error for BV1dNpe6jEj3: -404"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
