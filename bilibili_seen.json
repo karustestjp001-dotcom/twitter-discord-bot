@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-02T02:07:33+08:00"
+      "last_seen_at": "2026-12-02T02:37:29+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3900,7 +3900,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-02T02:07:57+08:00"
+      "last_seen_at": "2026-12-02T02:37:53+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全8集 超清中字（更新中）",
@@ -3995,7 +3995,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-02T02:08:00+08:00"
+      "last_seen_at": "2026-12-02T02:37:56+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5007,7 +5007,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-12-02T02:08:10+08:00"
+      "last_seen_at": "2026-12-02T02:38:13+08:00"
     },
     "BV13n1tzaEfL": {
       "title": "凡人修仙传 第202集 慕兰之战26",
@@ -5031,10 +5031,33 @@
         }
       ],
       "last_seen_at": "2026-11-28T11:07:58+08:00"
+    },
+    "BV1WL1Bz1Ez3": {
+      "title": "〖黑暗机器 DARK MACHINE〗第8话",
+      "owner": "晓月の诗",
+      "owner_mid": "3493112693394137",
+      "aid": "117712487448840",
+      "thread_key": "dark_machine",
+      "pubdate": 1796150093,
+      "page_count": 1,
+      "seen_cids": [
+        "44087378528"
+      ],
+      "pages": [
+        {
+          "cid": "44087378528",
+          "page": 1,
+          "part": "〖黑暗机器 DARK MACHINE〗第8话",
+          "episode_no": 8,
+          "episode_no_explicit": true,
+          "duration": 1669
+        }
+      ],
+      "last_seen_at": "2026-12-02T02:38:26+08:00"
     }
   },
   "last_checked_date": "2026-12-02",
-  "last_checked_at": "2026-12-02T02:08:24+08:00",
+  "last_checked_at": "2026-12-02T02:38:34+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5223,7 +5246,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-02T02:08:02+08:00",
+      "last_checked_at": "2026-12-02T02:37:58+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -5609,7 +5632,7 @@
       "alerted_at": "2026-11-07T11:09:25+08:00"
     },
     "dark_machine": {
-      "last_episode_notification_at": "2026-11-25T02:38:58+08:00",
+      "last_episode_notification_at": "2026-12-02T02:38:26+08:00",
       "source_check_complete": true,
       "source_alerts": {
         "upload:3493112693394137:dark_machine": {
@@ -6032,6 +6055,10 @@
     "bilibili:BV1KsHj62Esc:9": {
       "message_id": "1576872396269289512",
       "thread_id": "1561427452084092941"
+    },
+    "bilibili:BV1WL1Bz1Ez3:1": {
+      "message_id": "1577393454915526700",
+      "thread_id": "1561427446144696363"
     }
   },
   "repair_batches": {
