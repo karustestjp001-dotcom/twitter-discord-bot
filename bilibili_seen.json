@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-03T02:07:39+08:00"
+      "last_seen_at": "2026-12-03T02:37:29+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-03T02:08:03+08:00"
+      "last_seen_at": "2026-12-03T02:37:53+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全8集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-03T02:08:06+08:00"
+      "last_seen_at": "2026-12-03T02:37:56+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5002,7 +5002,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-03T02:08:20+08:00"
+      "last_seen_at": "2026-12-03T02:38:43+08:00"
     },
     "BV1nw1tzyEpz": {
       "title": "【4K超清】某暗部的少女共栖 第8话",
@@ -5025,7 +5025,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-12-03T02:08:29+08:00"
+      "last_seen_at": "2026-12-03T02:38:13+08:00"
     },
     "BV13n1tzaEfL": {
       "title": "凡人修仙传 第202集 慕兰之战26",
@@ -5071,11 +5071,11 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-03T02:08:42+08:00"
+      "last_seen_at": "2026-12-03T02:38:29+08:00"
     }
   },
   "last_checked_date": "2026-12-03",
-  "last_checked_at": "2026-12-03T02:09:00+08:00",
+  "last_checked_at": "2026-12-03T02:38:45+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5264,7 +5264,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-03T02:08:08+08:00",
+      "last_checked_at": "2026-12-03T02:37:58+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -5515,12 +5515,13 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:224267770:student_council_holes": {
-          "active": true,
+          "active": false,
           "alerted_at": "2026-12-03T02:09:00+08:00",
           "receipt": {
             "message_id": "1577748435862421555",
             "thread_id": "1561427418848297113"
-          }
+          },
+          "recovered_at": "2026-12-03T02:38:45+08:00"
         },
         "video:BV1yqp46GEdk": {
           "active": true,
@@ -6202,8 +6203,7 @@
     "video:BV1Pkph6sEee": "Bilibili pagelist unavailable for BV1Pkph6sEee: -404",
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
-    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404",
-    "upload:224267770:student_council_holes": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=224267770&keywords=%E5%AD%A6%E7%94%9F%E4%BC%9A&ps=30&pn=1"
+    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
