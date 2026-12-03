@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-03T20:37:32+08:00"
+      "last_seen_at": "2026-12-03T21:07:37+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-03T20:37:54+08:00"
+      "last_seen_at": "2026-12-03T21:08:01+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-03T20:37:57+08:00"
+      "last_seen_at": "2026-12-03T21:08:04+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5025,7 +5025,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-12-03T20:08:13+08:00"
+      "last_seen_at": "2026-12-03T21:08:21+08:00"
     },
     "BV13n1tzaEfL": {
       "title": "凡人修仙传 第202集 慕兰之战26",
@@ -5071,11 +5071,34 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-03T20:08:40+08:00"
+      "last_seen_at": "2026-12-03T21:08:52+08:00"
+    },
+    "BV1VpkCzvE7S": {
+      "title": "『FX战士久留美』第10话【中文字幕】",
+      "owner": "夏日幻听MCE",
+      "owner_mid": "224267770",
+      "aid": "117722402789845",
+      "thread_key": "fx_fighter_kurumi",
+      "pubdate": 1796301570,
+      "page_count": 1,
+      "seen_cids": [
+        "44138105945"
+      ],
+      "pages": [
+        {
+          "cid": "44138105945",
+          "page": 1,
+          "part": "『FX战士久留美』第10话【中文字幕】",
+          "episode_no": 10,
+          "episode_no_explicit": true,
+          "duration": 1426
+        }
+      ],
+      "last_seen_at": "2026-12-03T21:08:15+08:00"
     }
   },
   "last_checked_date": "2026-12-03",
-  "last_checked_at": "2026-12-03T20:38:52+08:00",
+  "last_checked_at": "2026-12-03T21:08:52+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5264,7 +5287,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-03T20:38:00+08:00",
+      "last_checked_at": "2026-12-03T21:08:06+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -5484,7 +5507,7 @@
       "alerted_at": "2026-11-27T23:38:38+08:00"
     },
     "fx_fighter_kurumi": {
-      "last_episode_notification_at": "2026-11-26T21:08:02+08:00",
+      "last_episode_notification_at": "2026-12-03T21:08:15+08:00",
       "source_check_complete": false,
       "source_alerts": {
         "upload:224267770:fx_fighter_kurumi": {
@@ -5544,12 +5567,13 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:3493112693394137:dark_side_item": {
-          "active": true,
+          "active": false,
           "alerted_at": "2026-12-03T20:38:51+08:00",
           "receipt": {
             "message_id": "1578027742350418022",
             "thread_id": "1561427424594501652"
-          }
+          },
+          "recovered_at": "2026-12-03T21:08:52+08:00"
         },
         "video:BV1Pkph6sEee": {
           "active": true,
@@ -5566,13 +5590,12 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:4262884:firefly_wedding": {
-          "active": false,
-          "alerted_at": "2026-12-03T19:38:52+08:00",
+          "active": true,
+          "alerted_at": "2026-12-03T21:08:52+08:00",
           "receipt": {
-            "message_id": "1578012646639403139",
+            "message_id": "1578035294505013379",
             "thread_id": "1561427429417947207"
-          },
-          "recovered_at": "2026-12-03T20:08:40+08:00"
+          }
         },
         "video:BV1nWJX6KEst": {
           "active": true,
@@ -5650,15 +5673,16 @@
     },
     "dark_machine": {
       "last_episode_notification_at": "2026-12-02T02:38:26+08:00",
-      "source_check_complete": false,
+      "source_check_complete": true,
       "source_alerts": {
         "upload:3493112693394137:dark_machine": {
-          "active": true,
+          "active": false,
           "alerted_at": "2026-12-03T20:38:51+08:00",
           "receipt": {
             "message_id": "1578027741507358861",
             "thread_id": "1561427446144696363"
-          }
+          },
+          "recovered_at": "2026-12-03T21:08:52+08:00"
         }
       }
     },
@@ -6075,6 +6099,10 @@
     "bilibili:BV1WL1Bz1Ez3:1": {
       "message_id": "1577393454915526700",
       "thread_id": "1561427446144696363"
+    },
+    "bilibili:BV1VpkCzvE7S:1": {
+      "message_id": "1578035137679986729",
+      "thread_id": "1561427411478905003"
     }
   },
   "repair_batches": {
@@ -6201,9 +6229,8 @@
     "video:BV1Pkph6sEee": "Bilibili pagelist unavailable for BV1Pkph6sEee: -404",
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
-    "video:BV1dNpe6jEj3": "Bilibili API error for BV1dNpe6jEj3: -404",
-    "upload:3493112693394137:dark_side_item": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=3493112693394137&keywords=%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96&ps=30&pn=1",
-    "upload:3493112693394137:dark_machine": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=3493112693394137&keywords=%E9%BB%91%E6%9A%97%E6%9C%BA%E5%99%A8&ps=30&pn=1"
+    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404",
+    "upload:4262884:firefly_wedding": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=4262884&keywords=%E8%90%A4%E7%81%AB%E8%99%AB&ps=30&pn=1"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
