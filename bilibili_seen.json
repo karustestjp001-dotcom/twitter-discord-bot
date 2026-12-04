@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-04T10:07:39+08:00"
+      "last_seen_at": "2026-12-04T10:37:30+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-04T10:08:03+08:00"
+      "last_seen_at": "2026-12-04T10:37:53+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-04T10:08:06+08:00"
+      "last_seen_at": "2026-12-04T10:37:56+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5025,7 +5025,7 @@
           "duration": 1848
         }
       ],
-      "last_seen_at": "2026-12-04T10:08:26+08:00"
+      "last_seen_at": "2026-12-04T10:38:13+08:00"
     },
     "BV13n1tzaEfL": {
       "title": "凡人修仙传 第202集 慕兰之战26",
@@ -5094,11 +5094,11 @@
           "duration": 1426
         }
       ],
-      "last_seen_at": "2026-12-04T10:08:14+08:00"
+      "last_seen_at": "2026-12-04T10:38:07+08:00"
     }
   },
   "last_checked_date": "2026-12-04",
-  "last_checked_at": "2026-12-04T10:08:56+08:00",
+  "last_checked_at": "2026-12-04T10:38:42+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5287,7 +5287,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-04T10:08:08+08:00",
+      "last_checked_at": "2026-12-04T10:37:58+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -6224,7 +6224,7 @@
   },
   "last_check_failures": {
     "video:BV1CPJY67E2o": "Bilibili pagelist unavailable for BV1CPJY67E2o: -404",
-    "video:BV1akH96fEjw": "Bilibili pagelist unavailable for BV1akH96fEjw: -404",
+    "video:BV1akH96fEjw": "Bilibili API error for BV1akH96fEjw: -404",
     "video:BV1yqp46GEdk": "Bilibili pagelist unavailable for BV1yqp46GEdk: -404",
     "video:BV1Pkph6sEee": "Bilibili pagelist unavailable for BV1Pkph6sEee: -404",
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
