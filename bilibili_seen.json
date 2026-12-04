@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-04T23:37:36+08:00"
+      "last_seen_at": "2026-12-05T00:07:29+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-04T23:38:00+08:00"
+      "last_seen_at": "2026-12-05T00:07:53+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-04T23:38:03+08:00"
+      "last_seen_at": "2026-12-05T00:07:56+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5002,7 +5002,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-04T23:38:10+08:00"
+      "last_seen_at": "2026-12-05T00:08:07+08:00"
     },
     "BV1nw1tzyEpz": {
       "title": "【4K超清】某暗部的少女共栖 第8话",
@@ -5071,7 +5071,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-04T23:38:36+08:00"
+      "last_seen_at": "2026-12-05T00:08:35+08:00"
     },
     "BV1VpkCzvE7S": {
       "title": "『FX战士久留美』第10话【中文字幕】",
@@ -5094,11 +5094,34 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-04T23:38:13+08:00"
+      "last_seen_at": "2026-12-05T00:08:10+08:00"
+    },
+    "BV1R4k4zoE9s": {
+      "title": "〖某暗部的少女共栖〗第9话",
+      "owner": "晓月の诗",
+      "owner_mid": "3493112693394137",
+      "aid": "117728761349847",
+      "thread_key": "dark_side_item",
+      "pubdate": 1796398724,
+      "page_count": 1,
+      "seen_cids": [
+        "44173036940"
+      ],
+      "pages": [
+        {
+          "cid": "44173036940",
+          "page": 1,
+          "part": "〖某暗部的少女共栖〗第9话",
+          "episode_no": 9,
+          "episode_no_explicit": true,
+          "duration": 1719
+        }
+      ],
+      "last_seen_at": "2026-12-05T00:08:20+08:00"
     }
   },
-  "last_checked_date": "2026-12-04",
-  "last_checked_at": "2026-12-04T23:38:56+08:00",
+  "last_checked_date": "2026-12-05",
+  "last_checked_at": "2026-12-05T00:08:47+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5287,7 +5310,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-04T23:38:05+08:00",
+      "last_checked_at": "2026-12-05T00:07:59+08:00",
       "last_seen_pubdate": 1795834800
     }
   },
@@ -5562,7 +5585,7 @@
       }
     },
     "dark_side_item": {
-      "last_episode_notification_at": "2026-11-28T00:08:07+08:00",
+      "last_episode_notification_at": "2026-12-05T00:08:20+08:00",
       "source_check_complete": false,
       "source_alerts": {
         "upload:3493112693394137:dark_side_item": {
@@ -6103,6 +6126,10 @@
     "bilibili:BV1VpkCzvE7S:1": {
       "message_id": "1578035137679986729",
       "thread_id": "1561427411478905003"
+    },
+    "bilibili:BV1R4k4zoE9s:1": {
+      "message_id": "1578442844933460050",
+      "thread_id": "1561427424594501652"
     }
   },
   "repair_batches": {
