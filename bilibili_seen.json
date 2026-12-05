@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-05T20:07:36+08:00"
+      "last_seen_at": "2026-12-05T20:37:28+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T20:08:00+08:00"
+      "last_seen_at": "2026-12-05T20:37:52+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-05T20:08:03+08:00"
+      "last_seen_at": "2026-12-05T20:37:55+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5071,7 +5071,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T20:08:33+08:00"
+      "last_seen_at": "2026-12-05T20:38:28+08:00"
     },
     "BV1VpkCzvE7S": {
       "title": "『FX战士久留美』第10话【中文字幕】",
@@ -5094,7 +5094,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-05T20:08:11+08:00"
+      "last_seen_at": "2026-12-05T20:38:06+08:00"
     },
     "BV1R4k4zoE9s": {
       "title": "【4K超清】某暗部的少女共栖 第9话",
@@ -5144,7 +5144,7 @@
     }
   },
   "last_checked_date": "2026-12-05",
-  "last_checked_at": "2026-12-05T20:08:48+08:00",
+  "last_checked_at": "2026-12-05T20:38:49+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5333,7 +5333,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-05T20:08:06+08:00",
+      "last_checked_at": "2026-12-05T20:37:58+08:00",
       "last_seen_pubdate": 1796439600
     }
   },
@@ -5613,12 +5613,13 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:3493112693394137:dark_side_item": {
-          "active": true,
+          "active": false,
           "alerted_at": "2026-12-05T20:08:48+08:00",
           "receipt": {
             "message_id": "1578744953452892261",
             "thread_id": "1561427424594501652"
-          }
+          },
+          "recovered_at": "2026-12-05T20:38:49+08:00"
         },
         "video:BV1Pkph6sEee": {
           "active": true,
@@ -5635,13 +5636,12 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:4262884:firefly_wedding": {
-          "active": false,
-          "alerted_at": "2026-12-05T16:38:57+08:00",
+          "active": true,
+          "alerted_at": "2026-12-05T20:38:49+08:00",
           "receipt": {
-            "message_id": "1578692141801017468",
+            "message_id": "1578752506207666219",
             "thread_id": "1561427429417947207"
-          },
-          "recovered_at": "2026-12-05T17:08:42+08:00"
+          }
         },
         "video:BV1nWJX6KEst": {
           "active": true,
@@ -6284,7 +6284,7 @@
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
     "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404",
-    "upload:3493112693394137:dark_side_item": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=3493112693394137&keywords=%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96&ps=30&pn=1"
+    "upload:4262884:firefly_wedding": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=4262884&keywords=%E8%90%A4%E7%81%AB%E8%99%AB&ps=30&pn=1"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
