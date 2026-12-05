@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-05T10:37:31+08:00"
+      "last_seen_at": "2026-12-05T11:07:26+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T10:37:55+08:00"
+      "last_seen_at": "2026-12-05T11:07:50+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-05T10:37:58+08:00"
+      "last_seen_at": "2026-12-05T11:07:53+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5071,7 +5071,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T10:38:34+08:00"
+      "last_seen_at": "2026-12-05T11:08:45+08:00"
     },
     "BV1VpkCzvE7S": {
       "title": "『FX战士久留美』第10话【中文字幕】",
@@ -5094,10 +5094,10 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-05T10:38:09+08:00"
+      "last_seen_at": "2026-12-05T11:08:03+08:00"
     },
     "BV1R4k4zoE9s": {
-      "title": "〖某暗部的少女共栖〗第9话",
+      "title": "【4K超清】某暗部的少女共栖 第9话",
       "owner": "晓月の诗",
       "owner_mid": "3493112693394137",
       "aid": "117728761349847",
@@ -5105,23 +5105,46 @@
       "pubdate": 1796398724,
       "page_count": 1,
       "seen_cids": [
-        "44175723700"
+        "44182537201"
       ],
       "pages": [
         {
-          "cid": "44175723700",
+          "cid": "44182537201",
           "page": 1,
-          "part": "09简中",
+          "part": "09",
           "episode_no": 9,
           "episode_no_explicit": true,
-          "duration": 1719
+          "duration": 1805
         }
       ],
-      "last_seen_at": "2026-12-05T10:38:18+08:00"
+      "last_seen_at": "2026-12-05T11:08:35+08:00"
+    },
+    "BV1Wgk4zzEPZ": {
+      "title": "凡人修仙传 第203集 慕兰之战27",
+      "owner": "Bilibili 番剧",
+      "owner_mid": "",
+      "aid": "",
+      "thread_key": "a_record_of_a_mortal_journey",
+      "pubdate": 1796439600,
+      "page_count": 1,
+      "seen_cids": [
+        "44174216624"
+      ],
+      "pages": [
+        {
+          "cid": "44174216624",
+          "page": 1,
+          "part": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
+          "episode_no": 203,
+          "episode_no_explicit": true,
+          "duration": 1278
+        }
+      ],
+      "last_seen_at": "2026-12-05T11:07:57+08:00"
     }
   },
   "last_checked_date": "2026-12-05",
-  "last_checked_at": "2026-12-05T10:38:49+08:00",
+  "last_checked_at": "2026-12-05T11:08:45+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5310,8 +5333,8 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-05T10:38:00+08:00",
-      "last_seen_pubdate": 1795834800
+      "last_checked_at": "2026-12-05T11:07:57+08:00",
+      "last_seen_pubdate": 1796439600
     }
   },
   "youtube": {
@@ -5435,7 +5458,7 @@
       }
     },
     "a_record_of_a_mortal_journey": {
-      "last_episode_notification_at": "2026-11-28T11:07:58+08:00",
+      "last_episode_notification_at": "2026-12-05T11:07:57+08:00",
       "source_check_complete": true,
       "source_alerts": {
         "bangumi:28747": {
@@ -6130,6 +6153,10 @@
     "bilibili:BV1R4k4zoE9s:1": {
       "message_id": "1578442844933460050",
       "thread_id": "1561427424594501652"
+    },
+    "bilibili:BV1Wgk4zzEPZ:1": {
+      "message_id": "1578608845373186120",
+      "thread_id": "1524213532445376613"
     }
   },
   "repair_batches": {
