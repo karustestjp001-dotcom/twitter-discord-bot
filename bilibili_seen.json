@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-05T22:37:26+08:00"
+      "last_seen_at": "2026-12-05T23:07:28+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T22:37:50+08:00"
+      "last_seen_at": "2026-12-05T23:07:52+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4013,7 +4013,7 @@
           "duration": 1618
         }
       ],
-      "last_seen_at": "2026-12-05T22:37:53+08:00"
+      "last_seen_at": "2026-12-05T23:07:55+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5071,7 +5071,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-05T22:38:26+08:00"
+      "last_seen_at": "2026-12-05T23:08:18+08:00"
     },
     "BV1VpkCzvE7S": {
       "title": "『FX战士久留美』第10话【中文字幕】",
@@ -5094,7 +5094,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-05T22:38:04+08:00"
+      "last_seen_at": "2026-12-05T23:08:03+08:00"
     },
     "BV1R4k4zoE9s": {
       "title": "【4K超清】某暗部的少女共栖 第9话",
@@ -5144,7 +5144,7 @@
     }
   },
   "last_checked_date": "2026-12-05",
-  "last_checked_at": "2026-12-05T22:38:40+08:00",
+  "last_checked_at": "2026-12-05T23:08:20+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5333,7 +5333,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-05T22:37:55+08:00",
+      "last_checked_at": "2026-12-05T23:07:58+08:00",
       "last_seen_pubdate": 1796439600
     }
   },
@@ -5636,12 +5636,13 @@
       "source_check_complete": false,
       "source_alerts": {
         "upload:4262884:firefly_wedding": {
-          "active": true,
+          "active": false,
           "alerted_at": "2026-12-05T22:38:40+08:00",
           "receipt": {
             "message_id": "1578782667367784493",
             "thread_id": "1561427429417947207"
-          }
+          },
+          "recovered_at": "2026-12-05T23:08:20+08:00"
         },
         "video:BV1nWJX6KEst": {
           "active": true,
@@ -6283,8 +6284,7 @@
     "video:BV1Pkph6sEee": "Bilibili pagelist unavailable for BV1Pkph6sEee: -404",
     "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
-    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404",
-    "upload:4262884:firefly_wedding": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=4262884&keywords=%E8%90%A4%E7%81%AB%E8%99%AB&ps=30&pn=1"
+    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
