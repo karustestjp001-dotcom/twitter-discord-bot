@@ -185,7 +185,7 @@
           "duration": 1191
         }
       ],
-      "last_seen_at": "2026-12-10T04:37:32+08:00"
+      "last_seen_at": "2026-12-10T05:07:33+08:00"
     },
     "BV1jhM56oE3t": {
       "title": "『雷霆三人行』第1话",
@@ -3918,7 +3918,7 @@
           "duration": 1669
         }
       ],
-      "last_seen_at": "2026-12-10T04:37:54+08:00"
+      "last_seen_at": "2026-12-10T05:07:57+08:00"
     },
     "BV1KsHj62Esc": {
       "title": "【与暗黑召唤师秘密恋爱中】全12集 超清中字（更新中）",
@@ -4022,7 +4022,7 @@
           "duration": 1542
         }
       ],
-      "last_seen_at": "2026-12-10T04:37:57+08:00"
+      "last_seen_at": "2026-12-10T05:08:00+08:00"
     },
     "BV1gjp36rEUf": {
       "title": "『脑洞学生会！』第2话【中文字幕】",
@@ -5011,7 +5011,7 @@
           "duration": 1778
         }
       ],
-      "last_seen_at": "2026-12-10T04:38:08+08:00"
+      "last_seen_at": "2026-12-10T05:08:11+08:00"
     },
     "BV1nw1tzyEpz": {
       "title": "【4K超清】某暗部的少女共栖 第8话",
@@ -5153,7 +5153,7 @@
     }
   },
   "last_checked_date": "2026-12-10",
-  "last_checked_at": "2026-12-10T04:38:47+08:00",
+  "last_checked_at": "2026-12-10T05:09:01+08:00",
   "threads": {
     "BV11kMh6WEe5": {
       "thread_id": "1524206562405777498",
@@ -5342,7 +5342,7 @@
   },
   "bangumi": {
     "a_record_of_a_mortal_journey": {
-      "last_checked_at": "2026-12-10T04:37:59+08:00",
+      "last_checked_at": "2026-12-10T05:08:02+08:00",
       "last_seen_pubdate": 1796439600
     }
   },
@@ -5729,16 +5729,15 @@
     },
     "dark_machine": {
       "last_episode_notification_at": "2026-12-02T02:38:26+08:00",
-      "source_check_complete": true,
+      "source_check_complete": false,
       "source_alerts": {
         "upload:3493112693394137:dark_machine": {
-          "active": false,
-          "alerted_at": "2026-12-09T14:08:57+08:00",
+          "active": true,
+          "alerted_at": "2026-12-10T05:09:01+08:00",
           "receipt": {
-            "message_id": "1580103945311887562",
+            "message_id": "1580330455713058827",
             "thread_id": "1561427446144696363"
-          },
-          "recovered_at": "2026-12-09T15:08:57+08:00"
+          }
         }
       },
       "alerted_for": "2026-12-02T02:38:26+08:00",
@@ -6301,9 +6300,10 @@
     "video:BV1akH96fEjw": "Bilibili pagelist unavailable for BV1akH96fEjw: -404",
     "video:BV1yqp46GEdk": "Bilibili pagelist unavailable for BV1yqp46GEdk: -404",
     "video:BV1Pkph6sEee": "Bilibili pagelist unavailable for BV1Pkph6sEee: -404",
-    "video:BV1nWJX6KEst": "Bilibili API error for BV1nWJX6KEst: 62002",
+    "video:BV1nWJX6KEst": "Bilibili pagelist unavailable for BV1nWJX6KEst: -404",
     "video:BV1GTpn6BEsH": "Bilibili pagelist unavailable for BV1GTpn6BEsH: -404",
-    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404"
+    "video:BV1dNpe6jEj3": "Bilibili pagelist unavailable for BV1dNpe6jEj3: -404",
+    "upload:3493112693394137:dark_machine": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/series/recArchivesByKeywords?mid=3493112693394137&keywords=%E9%BB%91%E6%9A%97%E6%9C%BA%E5%99%A8&ps=30&pn=1"
   },
   "enrollment_batches": {
     "2026-10-19-autumn-nine": {
