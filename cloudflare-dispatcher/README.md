@@ -1,6 +1,6 @@
 # Cloudflare Dispatcher
 
-這個 Worker 只負責定時呼叫 GitHub API，觸發 `Twitter Monitor` 與 `Bilibili Monitor` workflows。
+這個 Worker 定時呼叫 GitHub API。自 2026-12-10 起，追番暫停，Worker 只觸發 `Twitter Monitor`。
 
 ## 需要的 GitHub Token
 
@@ -46,4 +46,8 @@ curl https://twitter-discord-bot-dispatcher.<你的子網域>.workers.dev/health
 curl -X POST "https://twitter-discord-bot-dispatcher.<你的子網域>.workers.dev/dispatch?token=<TRIGGER_SECRET>"
 ```
 
-Cron 會在每小時第 7 與第 37 分鐘觸發，並同時 dispatch `twitter-monitor.yml` 與 `bilibili-monitor.yml`。Cron 使用 UTC 計算小時，但分鐘不會因時區改變。
+Cron 會在每小時第 7 與第 37 分鐘觸發。排程時間未因暫停追番而變更。
+
+## 恢復追番
+
+等使用者明確要求恢復，再重新啟用 GitHub Actions 的 `Bilibili Monitor`，並把 `bilibili-monitor.yml` 加回 Cloudflare 的 `GITHUB_WORKFLOW_IDS`。追番設定和已發集數保留在原處，恢復時不清空進度。
