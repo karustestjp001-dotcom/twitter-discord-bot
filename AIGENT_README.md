@@ -1,5 +1,8 @@
 # Twitter-Discord Bot 交接與狀態分析手冊 (For AI Agents)
 
+目前 X 轉發以 `main.py` 和 `.github/workflows/twitter-monitor.yml` 為準。監控使用 FxEmbed 公開媒體時間軸和 `user_ids.json`，Discord 回覆確認後才推進各頻道進度。下文的 twikit、Cookie 與合併 workflow 為舊版紀錄。
+
+
 本文件整理「Twitter/X -> Discord 媒體轉發機器人」目前架構、排程方式、限速處理、已修過的重複發文問題，以及所有重要檔案的絕對路徑。
 
 給下一個 AI 代理時，請優先讀本文件，再讀 `main.py`、`config.py`、`.github/workflows/monitor.yml`、`cloudflare-dispatcher/src/index.ts`。

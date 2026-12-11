@@ -39,15 +39,10 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      # 從 GitHub Secret 還原 cookies.json
-      - name: Restore Twitter cookies
-        run: |
-          echo "${{ secrets.TWITTER_COOKIES }}" | base64 -d > cookies.json
-          echo "✅ cookies.json 已還原"
+        run: python -m pip install requests
 
       - name: Run Twitter monitor
+        id: monitor
         env:
           WEBHOOK_ILLUSTRATORS:   ${{ secrets.WEBHOOK_ILLUSTRATORS }}
           WEBHOOK_VRC:            ${{ secrets.WEBHOOK_VRC }}
@@ -62,6 +57,7 @@ jobs:
 
       # 把更新後的 last_seen.json 與 user_ids.json commit 回 repo
       - name: Save Twitter progress
+        if: ${{ always() && steps.monitor.outcome != 'skipped' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

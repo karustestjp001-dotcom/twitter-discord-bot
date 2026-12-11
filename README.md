@@ -7,22 +7,9 @@
 
 ## 部署步驟（照順序做）
 
-### 第一步：在你的電腦上產生 Twitter Cookies
+### 第一步：準備執行環境
 
-> 需要先安裝 Python：https://www.python.org/downloads/
-
-```bash
-# 安裝套件
-pip install twikit
-
-# 執行設定腳本
-python setup_cookies.py
-```
-
-依照提示輸入 Twitter 備用帳號的帳號名稱、Email、密碼。
-腳本會產生一段很長的文字（base64 編碼），**複製它**。
-
----
+使用 Python 3.11 和 `requests`，由 FxEmbed 公開媒體時間軸依 X 帳號 ID 讀取貼文。
 
 ### 第二步：建立 GitHub Repository
 
@@ -54,12 +41,13 @@ git push -u origin main
 
 | Secret 名稱 | 值 |
 |---|---|
-| `TWITTER_COOKIES` | 剛才複製的那段 base64 文字 |
 | `WEBHOOK_ILLUSTRATORS` | （你的 illustrators Webhook URL）|
 | `WEBHOOK_VRC` | （你的 VRC Webhook URL）|
 | `WEBHOOK_VIDEO_CREATORS` | （你的 video-creators Webhook URL）|
 | `WEBHOOK_3D_MODELERS` | （你的 3d-modelers Webhook URL）|
 | `WEBHOOK_GRAPHIC_DESIGN` | （你的 graphic-design Webhook URL）|
+| `WEBHOOK_DEFYING_FATE` | （你的 defying-fate Webhook URL）|
+| `WEBHOOK_WICKEDGAME` | （你的 wickedgame Webhook URL）|
 | `WEBHOOK_PHOTOGRAPHY` | （你的 photography Webhook URL）|
 | `WEBHOOK_AI_CREATORS` | （你的 ai-creators Webhook URL）|
 
@@ -111,8 +99,7 @@ npx wrangler deploy
 - **避免 60 天休眠**：GitHub 如果 60 天內 repo 沒有任何活動，會暫停排程。  
   你可以偶爾手動觸發一次 workflow，或在 Actions 頁面重新啟用。
 
-- **Cookies 過期**：Twitter 的 Cookie 通常可使用數週到數個月。  
-  如果機器人停止運作，重新執行 `setup_cookies.py` 並更新 `TWITTER_COOKIES` Secret 即可。
+- 在 Twitter Monitor 紀錄查看 `scanned`、`suspended`、`failed`、`sent`。暫停的帳號每輪重新確認；來源或投遞失敗會讓工作流程回報失敗，已確認的進度仍會儲存。
 
 - **新增監控帳號**：編輯 `config.py`，加入帳號名稱後 push 到 GitHub 即可。
 
@@ -124,7 +111,6 @@ npx wrangler deploy
 |---|---|
 | `config.py` | 監控帳號清單與頻道設定 |
 | `main.py` | 主程式邏輯 |
-| `setup_cookies.py` | 一次性 Cookie 產生腳本（只在本機執行）|
 | `last_seen.json` | 記錄每個帳號最後處理的推文 ID（自動更新）|
 | `requirements.txt` | Python 套件需求 |
 | `.github/workflows/twitter-monitor.yml` | Twitter GitHub Actions 排程設定 |
